@@ -22,16 +22,16 @@
 
 ## 4. Page composition
 
-- [ ] 4.1 Add frame and section node types with optional clipping
-- [ ] 4.2 Add group/ungroup and reparent-on-drop in the canvas and layers panel
-- [ ] 4.3 Hit-testing and selection that respects the tree and clipping
+- [x] 4.1 Add frame and section node types with optional clipping
+- [x] 4.2 Add group/ungroup and reparent-on-drop in the canvas and layers panel
+- [x] 4.3 Hit-testing and selection that respects the tree and clipping
 
 ## 5. Layout system
 
-- [ ] 5.1 Rulers + configurable grids (pixel, column) as non-exported overlays
-- [ ] 5.2 Snapping + smart guides (edges, centers, spacing) during drag/resize
-- [ ] 5.3 Alignment and distribution commands
-- [ ] 5.4 Auto-layout containers (stack/grid) with gap/padding/align; per-child resize constraints; layout pass before render
+- [x] 5.1 Rulers + configurable grids (pixel, column) as non-exported overlays
+- [x] 5.2 Snapping + smart guides (edges, centers, spacing) during drag/resize
+- [x] 5.3 Alignment and distribution commands
+- [x] 5.4 Auto-layout containers (stack/grid) with gap/padding/align; per-child resize constraints; layout pass before render
 
 ## 6. Vector tools
 

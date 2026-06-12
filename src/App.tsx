@@ -239,9 +239,13 @@ export default function App() {
           break;
         }
       }
+      // Snapshot the ids NOW: the setScene updater runs later (during the next
+      // render), after dragSnapshot has been reset below — reading the ref
+      // inside the updater would see an empty map and silently do nothing.
+      const movedIds = [...dragSnapshot.current.keys()];
       setScene((s) => {
         let t = s;
-        for (const [id] of dragSnapshot.current) {
+        for (const id of movedIds) {
           const newParent = targetFrame ?? t.rootId;
           if (t.nodes[id]?.parent === newParent) continue;
           const world = tree.worldPositionOf(t, id);
