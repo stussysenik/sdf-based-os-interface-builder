@@ -1,0 +1,34 @@
+{
+  "name": "sdf-interface-builder",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "fonts:msdf": "msdf-bmfont -f json -o public/msdf/atkinson.png -s 42 -r 6 -t msdf --smart-size --pot -i assets/fonts/charset.txt assets/fonts/AtkinsonHyperlegible-Regular.ttf && mv public/msdf/AtkinsonHyperlegible-Regular.json public/msdf/atkinson.json",
+    "collab:server": "y-websocket"
+  },
+  "dependencies": {
+    "ai": "^6.0.202",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "y-indexeddb": "^9.0.12",
+    "y-websocket": "^3.0.0",
+    "yjs": "^13.6.31"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@webgpu/types": "^0.1.49",
+    "msdf-bmfont-xml": "^2.8.0",
+    "opentype.js": "^2.0.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.9"
+  }
+}
